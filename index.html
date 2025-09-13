@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ravula Chaitanya Siva Krishna — Portfolio</title>
+    <meta name="description" content="Ravula Chaitanya Siva Krishna — Minimal, futuristic portfolio. Frontend Developer | UI/UX Designer. Projects, skills, experience, and contact." />
+    <meta name="keywords" content="Portfolio, Frontend, UI/UX, Web Developer, Designer, JavaScript, React" />
+    <link rel="canonical" href="https://your-domain.com/" />
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://your-domain.com/" />
+    <meta property="og:title" content="Ravula Chaitanya Siva Krishna — Portfolio" />
+    <meta property="og:description" content="Minimal, futuristic portfolio with projects, skills, and contact." />
+    <meta property="og:image" content="assets/og-image.png" />
+    <meta name="theme-color" content="#0f1226" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- Page Loader -->
+    <div id="loader" aria-hidden="true">
+      <div class="spinner">
+        <span></span>
+      </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="site-header" role="banner">
+      <div class="container nav-wrap">
+        <a href="#hero" class="brand" aria-label="Go to home">
+          <span class="brand-accent"></span> Ravula Chaitanya Siva Krishna
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+          <ul class="nav-list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#timeline">Timeline</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="actions">
+          <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode" title="Toggle theme">
+            <!-- icons injected by JS -->
+          </button>
+          <a class="btn btn-ghost" href="assets/chaitanya resume (2).pdf" download>Download Resume</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="content" class="site-main" role="main">
+      <!-- Hero Section -->
+      <section id="hero" class="section hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow reveal">Hello, I am</p>
+            <h1 class="headline reveal">Ravula Chaitanya Siva Krishna</h1>
+            <p class="tagline reveal">
+              <span class="typing" aria-label="Tagline typing effect">
+                <!-- JS types here -->
+              </span>
+            </p>
+            <div class="cta reveal">
+              <a class="btn btn-primary" href="#projects">View Projects</a>
+              <a class="btn btn-ghost" href="#contact">Contact Me</a>
+            </div>
+            <ul class="social reveal" aria-label="Social links">
+              <li><a href="https://github.com/chaitu135" target="_blank" rel="noopener" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.17c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.9 0-1.3.47-2.37 1.24-3.21-.12-.3-.54-1.51.12-3.15 0 0 1.01-.32 3.31 1.23a11.5 11.5 0 0 1 6.03 0c2.3-1.55 3.31-1.23 3.31-1.23.66 1.64.24 2.85.12 3.15.77.84 1.24 1.9 1.24 3.21 0 4.58-2.8 5.59-5.48 5.89.43.37.81 1.1.81 2.22v3.29c0 .32.21.7.82.58A12 12 0 0 0 12 .5Z"/></svg>
+              </a></li>
+              <li><a href="https://www.linkedin.com/in/ravula-chaitanya-sivakrishna-b51827281" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.5 8.5h4V23h-4V8.5zM8.5 8.5h3.8v2h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V23h-4v-6.7c0-1.6-.03-3.65-2.22-3.65-2.22 0-2.56 1.73-2.56 3.53V23h-4V8.5z"/></svg>
+              </a></li>
+              <li><a href="mailto:rchaitanyasivakrishna@gmail.com" aria-label="Email">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5L4 8V6l8 5 8-5v2Z"/></svg>
+              </a></li>
+            </ul>
+          </div>
+          <div class="hero-visual reveal" aria-hidden="true">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+          </div>
+        </div>
+        <div class="parallax-bg" aria-hidden="true"></div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="section about">
+        <div class="container grid-2">
+          <div class="about-media reveal">
+            <img src="assets/img.jpg" alt="Ravula Chaitanya Siva Krishna" loading="lazy" />
+          </div>
+          <div class="about-copy reveal">
+            <h2 class="section-title">About Me</h2>
+            <p>
+              I’m a Cybersecurity enthusiast and Full-Stack developer exploring the intersection of secure systems and intelligent applications. I combine a passion for AI tools with hands-on skills in web technologies to build innovative, safe, and impactful digital solutions.
+            </p>
+            <p class="muted">
+              My core philosophy is to build secure, accessible, and user-friendly experiences, combining clean architecture with thoughtful details that make technology both reliable and delightful.
+            </p>
+            <ul class="badges">
+              <li>Cybersecurity Enthusiast</li>
+             <li>Full-Stack Development</li>
+             <li>AI Tools Explorer</li>
+             <li>Clean Architecture</li>
+             <li>Continuous Learning</li>
+           </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="section skills">
+        <div class="container">
+          <h2 class="section-title reveal">Skills</h2>
+          <div class="skills-grid">
+            <!-- Repeatable skill-card items -->
+            <div class="skill-card reveal" title="HTML5">
+              <div class="icon html"></div>
+              <span>HTML5</span>
+            </div>
+            <div class="skill-card reveal" title="CSS3">
+              <div class="icon css"></div>
+              <span>CSS3</span>
+            </div>
+            <div class="skill-card reveal" title="JavaScript">
+              <div class="icon js"></div>
+              <span>JavaScript</span>
+            </div>
+            <div class="skill-card reveal" title="React">
+              <div class="icon react"></div>
+              <span>React</span>
+            </div>
+            <div class="skill-card reveal" title="Node.js">
+              <div class="icon node"></div>
+              <span>Node.js</span>
+            </div>
+            <div class="skill-card reveal" title="Angular">
+              <div class="icon angular"></div>
+              <span>angular js</span>
+            </div>
+            <div class="skill-card reveal" title="Prompt Engineering">
+              <div class="icon prompt-engineering"></div>
+              <span>Prompt Engineer</span>
+            </div>
+            <div class="skill-card reveal" title="python">
+              <div class="icon python"></div>
+              <span>python</span>
+            </div>
+            <div class="skill-card reveal" title="Git">
+              <div class="icon git"></div>
+              <span>Git</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="section projects">
+        <div class="container">
+          <h2 class="section-title reveal">Projects</h2>
+          <div class="projects-grid">
+            <!-- 1 -->
+            <article class="project-card reveal">
+              <div class="card-inner">
+                <div class="card-front">
+                  <img src="assets/project one.png" alt="Project screenshot 1" loading="lazy" />
+                  <h3>Text-To-PPT</h3>
+                </div>
+                <div class="card-back">
+                  <h3>Text-To-PPT</h3>
+                  <p>in this project(Text-To-PPT)that allows us to convert text into ppt version.</p>
+                  <div class="links">
+                    <a href="https://your-live-demo.com" target="_blank" rel="noopener" class="btn btn-ghost">Live</a>
+                    <a href="https://github.com/chaitu135/new-text-to-ppt-updatation" target="_blank" rel="noopener" class="btn btn-primary">Code</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <!-- 2 -->
+            <article class="project-card reveal">
+              <div class="card-inner">
+                <div class="card-front">
+                  <img src="assets/project 2 (2).png" alt="Project screenshot 2" loading="lazy" />
+                  <h3>student lookup</h3>
+                </div>
+                <div class="card-back">
+                  <h3>student lookup</h3>
+                  <p>its a demo project which will check database records and display details.</p>
+                  <div class="links">
+                    <a href="https://your-live-demo.com" target="_blank" rel="noopener" class="btn btn-ghost">Live</a>
+                    <a href="https://github.com/chaitu135/student-search" target="_blank" rel="noopener" class="btn btn-primary">Code</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <!-- 3 -->
+            <article class="project-card reveal">
+              <div class="card-inner">
+                <div class="card-front">
+                  <img src="assets/PROJECT 3 (2).png" alt="Project screenshot 3" loading="lazy" />
+                  <h3>E-commerce</h3>
+                </div>
+                <div class="card-back">
+                  <h3>E-commerce</h3>
+                  <p>in this project(E-commerce) we are going to build a e-commerce website with basic tools .</p>
+                  <div class="links">
+                    <a href="https://your-live-demo.com" target="_blank" rel="noopener" class="btn btn-ghost">Live</a>
+                    <a href="https://github.com/chaitu135/e-commer" target="_blank" rel="noopener" class="btn btn-primary">Code</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <!-- 4 -->
+            <article class="project-card reveal">
+              <div class="card-inner">
+                <div class="card-front">
+                  <img src="https://picsum.photos/800/600?tech=4" alt="Project screenshot 4" loading="lazy" />
+                  <h3>For future scope</h3>
+                </div>
+                <div class="card-back">
+                  <h3>For future scope</h3>
+                  <p>I dedicate this project to exploring new technologies and frameworks.</p>
+                  <div class="links">
+                    <a href="https://your-live-demo.com" target="_blank" rel="noopener" class="btn btn-ghost">Live</a>
+                    <a href="https://github.com/yourhandle/project" target="_blank" rel="noopener" class="btn btn-primary">Code</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience & Education Timeline -->
+      <section id="timeline" class="section timeline">
+        <div class="container">
+          <h2 class="section-title reveal">Experience & Education</h2>
+          <div class="timeline-wrap">
+            <div class="timeline-item reveal">
+              <div class="dot"></div>
+              <div class="content">
+                <h3>prompt-engineering intern - blackbucks</h3>
+                <span class="meta">3 months program 2025</span>
+                <p>Worked on developing and fine-tuning AI prompts for various applications.</p>
+              </div>
+            </div>
+            <div class="timeline-item reveal">
+              <div class="dot"></div>
+              <div class="content">
+                <h3>Cybersecurity intern — SkillDizer</h3>
+                <span class="meta">3 months program 2024</span>
+                <p>I have learn basic of cybersecurity principles and practices.</p>
+              </div>
+            </div>
+            <div class="timeline-item reveal">
+              <div class="dot"></div>
+              <div class="content">
+                <h3>B.Tech — BIET,JNTUK</h3>
+                <span class="meta">2022 — 2026</span>
+                <p>Specializing in Computer Science and Engineering.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Blog / Thoughts -->
+      <section id="blog" class="section blog">
+        <div class="container">
+          <h2 class="section-title reveal">Thoughts</h2>
+          <div class="blog-grid">
+            <article class="blog-card reveal">
+              <h3>Thinking Takes Time</h3>
+              <p>Reflections on the importance of patience in the design process.</p>
+              <a href="thought/thinking.html" class="text-blue-600 font-semibold hover:underline">Read more →</a>
+            </article>
+            <article class="blog-card reveal">
+              <h3>Every Small Action Matters</h3>
+              <p>Small actions can lead to significant changes over time.</p>
+              <a href="thought/small.html" class="text-blue-600 font-semibold hover:underline">Read more →</a>
+            </article>
+            <article class="blog-card reveal">
+              <h3>Discipline and Consistency</h3>
+              <p>How to maintain focus and consistency in your design process.</p>
+              <a href="thought/discipline.html" class="text-blue-600 font-semibold hover:underline">Read more →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section contact">
+        <div class="container">
+          <h2 class="section-title reveal">Contact</h2>
+          <form id="contact-form" class="contact-form reveal" aria-label="Contact form">
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required />
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Say hi..." required></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <span class="form-note">or email: <a href="mailto:youremail@example.com">rchaitanyasivakrishna@gmail.com</a></span>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container">
+        <p>© <span id="year"></span> Ravula Chaitanya Siva Krishna. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <button id="to-top" class="to-top" aria-label="Back to top">↑</button>
+
+    <!-- Scripts -->
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
